@@ -1,0 +1,44 @@
+# 13 kandidat — Cat Hotel Review: One Line, No Mercy
+# Bounty: u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6 | gate 1-159 karakter, target 120-150
+# Skor: round-robin pairwise lokal (Groq qwen/qwen3.8-27b), 1 call/pasangan, urutan bergantian, 78 game.
+# Pemenang: K (7.7 pts, seri dengan C; menang tie-break head-to-head vs C, margin 3 vs 2).
+# A/B/C = kandidat koordinator dari analisa; D-M = kandidat builder.
+
+[K] (138 karakter) — 7.7 pts / 12 game
+Two stars. The kitchen serves pellets on the floor, the bed is his snoring laptop, housekeeping stole my sunbeam, and checkout is the vet.
+
+[C] (151 karakter) — 7.7 pts / 12 game
+Two stars: the kitchen serves the same grey pellets nightly, the bed snores, the bellhop only carries me to the vet, and housekeeping stole my sunbeam.
+
+[A] (135 karakter) — 7.2 pts / 12 game
+Two stars. Dinner is grey pellets on the floor, the bed snores, the bellhop only carries me to the vet, and no one refills the sunbeam.
+
+[E] (150 karakter) — 6.8 pts / 12 game
+Two stars. Dinner is grey pellets on the floor, the bed moved during turndown, the bellhop only carries me to the vet, and nobody refills the sunbeam.
+
+[I] (141 karakter) — 6.7 pts / 12 game
+Two stars. The chef opens the can without ceremony, the bed hogs the warm spot, the concierge speaks no meow, and nobody refills the sunbeam.
+
+[F] (125 karakter) — 6.7 pts / 12 game
+One star. Same grey pellets every night, the bed snores, housekeeping vacuumed my sunbeam, and checkout is a trip to the vet.
+
+[L] (143 karakter) — 5.9 pts / 12 game
+One star. Dinner is pellets on the floor, the bed snores in my ear, the bellhop only carries me to the vet, and the Wi-Fi password is a secret.
+
+[D] (134 karakter) — 5.6 pts / 12 game
+One star. The chef eats the good stuff himself, the bed is his snoring face, the concierge speaks no meow, and checkout is a vet trip.
+
+[G] (122 karakter) — 5.3 pts / 12 game
+Two stars. The minibar is a plant, the bed is his snoring chest, the concierge speaks no meow, and checkout means the vet.
+
+[J] (129 karakter) — 4.7 pts / 12 game
+One star. Grey pellets nightly, a bed that snores and moves, a concierge who speaks no meow, and a checkout that ends at the vet.
+
+[H] (133 karakter) — 4.7 pts / 12 game
+One star. Dinner arrives on the floor with no knock, the bed snores, the staff speaks no meow, and checkout is a car ride to the vet.
+
+[M] (138 karakter) — 4.6 pts / 12 game
+Two stars. The chef serves the same grey pellets nightly, the bed snores, the staff ignores my do-not-disturb, and checkout is a vet trip.
+
+[B] (141 karakter) — 4.4 pts / 12 game
+One star. The chef serves pellets on the floor, the bed is his snoring face, the concierge speaks no meow, and checkout is a trip to the vet.
